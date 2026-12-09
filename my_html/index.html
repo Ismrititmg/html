@@ -1,67 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>
-        Swagatam🙏
-    </title>
-    <style>
-        table,
-        th,
-        td {
-            padding: 7px;
-            border-collapse: collapse;
-        }
-
-        body {
-            background-image: url("image.jpg");
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            min-width: 100vh;
-            margin: 40px;
-        }
-
-        .center-text {
-            text-align: center;
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="secb.css">
 </head>
 
-<h1 class="center-text"><i>HTML AND CSS</i></h1>
-
 <body>
-    <p>Web Technology I</p>
-    <ul>
-        <p> Live demo</p>
-        <li><a href="struture.html"> Structure</a></li>
-        <li><a href="text.html">Text</a></li>
-        <li><a href="table.html">Table</a></li>
-        <li><a href="form.html">Form</a></li>
-        <li><a href="media.html">media</a></li>
-        <li><a href="more.html">more</a></li>
-    </ul>
-    <h2>1. Document structure elements</h2>
-    <p> <b>&lt;artical&gt;</b>
-        <br>An independent, self-contained piece of mind.<br>
-        Published.<br>
-        <b> &lt;aside&gt;</b><br>
-        side content related to main content, such as a sidebar or note.<br>
-        Other structure &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;footer&gt;
-    </p>
-    <h3>2.Text and phrase elements</h3>
-    <p><b>Headings, Paragraph and Phrase</b><br>
-        This is a paragraph with <b>bold text, </b><strong> important text, </strong><i>italic text, </i><em>emphasized
-            text, </em><mark>Highlighted text, </mark>
-        <small>small text, </small> <strike>deleted,</strike>
-    <u> inserted text, </u> H<sub>2</sub>O and X<sup>2</sup>.
-<br>
-A paragrah using class="highlighted"
-Two class: uppercase and bold
-<br><br>
-Text with text shadow<br>
-"The web is foe everyone,"The og"
-</p>
+
+    <header class="site-header">
+        <h1>HTML5 + CSS CLASS DEMO</h1>
+        <p>
+            Web Technology I (CSIT.316)| B.Sc.CSIT.5th Semester
+        </p>
+        <span class="badge">Live demo</span>
+    </header>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#structure">structure</a></li>
+            <li><a href="#Text">Text</a></li>
+            <li><a href="#Table">Table</a></li>
+            <li><a href="#Forms">Forms</a></li>
+            <li><a href="#Media">Media</a></li>
+            <li><a href="#More">More</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section>
+            <h2>1. Document structure elements</h2>
+            <div class="two-col">
+                <article class="card">
+                    <h3>
+                        &lt;article&gt;
+                    </h3>
+                    <p>
+                        An independent, self-contained piece of content such as a blog post or news item
+                    </p>
+                    <p class="muted">
+                        Published <time datetime="2026-12-06">6 December</time>
+                    </p>
+                </article>
+
+                <aside class="card">
+                    <h3>&lt;aside&gt;</h3>
+                    <p>Side content related to the main content, such as a sidebar or note.</p>
+                    <p>Other structure elements:
+                    <pre>&lt;header&gt;,&lt;nav&gt;,&lt;main&gt;,&lt;section&gt;,&lt;footer&gt;</pre>
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section>
+            <div class="card">
+                <h2>Text and phrase elements</h2>
+                <h3>Headings, paragraphs and phrases</h3>
+                <p>This is paragraph with <span
+                        style="font-weight: bold;">bold</span>,<i>italic</i>,<u>underline</u>,<mark>marked
+                        text</mark>,<small>small
+                        text</small>,<strike>deleted</strike>,<u>inserted</u>,H<sub>2</sub>O,x<sup>2</sup> and <span
+                        style="text-decoration-line: underline;
+        text-decoration-style: dotted;">HTML</span>.</p>
+
+                <p class="highlight">A paragraph using class="highlight".</p>
+                <p class="uppercase bold">Teo classes: uppercase and bold</p>
+                <p class="shadow bold">text with <text-shadow>text-shadow</text-shadow></p>
+                <p>
+                <blockquote>The Web is for everyone.</blockquote>
+                </p>
+            </div>
+        </section>
+    </main>
+
 </body>
 
 </html>
